@@ -9,12 +9,13 @@ public interface UserService {
 	//save
 		UserDto saveUser(UserDto userDto);
 		//update 
-		public UserDto saveUser(UserDto userDto,String userId);
+		public UserDto updateUser(UserDto userDto,String userId);
 		//
 		List<UserDto>getAll();
 		
-		List<UserDto>getUserByName(String name);
-		List<UserDto>getUserByEmail(String email);
+		List<UserDto>getUserByName(String username);
+		
+		UserDto getUserByEmail(String email);
 		
 		UserDto getUserById(String userId);
 		
